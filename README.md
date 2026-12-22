@@ -1,22 +1,33 @@
-# Madhavi Balsara — Portfolio
+# Madhavi Balsara – Portfolio
 
-A responsive, static portfolio website built from the supplied resume and certificate PDFs.
+Welcome to my personal portfolio website!
 
-## Preview locally
-Open `index.html` in a browser.
+This portfolio showcases my skills, projects, certifications, and achievements.
 
-## Publish with Netlify
-1. Extract this ZIP.
-2. Open https://app.netlify.com/drop
-3. Drag the extracted `madhavi-portfolio` folder onto the page.
-4. Netlify will publish the site and provide a public URL.
+## About Me
+I am Madhavi Balsara, passionate about technology, app development, data analytics, and continuous learning.
 
-## Included
-- `index.html`, `style.css`, `script.js`
-- `Madhavi-Balsara-Resume.pdf`
-- `certificates/` — all 9 supplied certificate PDFs
+## Skills
+- Python, SQL
+- Flutter, Dart
+- HTML, CSS
+- Power BI, Tableau
+- Pandas, Matplotlib, Seaborn
+- Firebase, Supabase
+- Git and GitHub
 
-## Before publishing
-- Add GitHub profile URL if you want it linked (the resume only listed “GitHub” without a URL).
-- Add live demo / GitHub repository links for projects when available.
-- Confirm whether you want your phone number displayed publicly; it is intentionally omitted from the public page.
+## Projects
+- Furry Friend App
+- Youthpreneur Hub App
+- Udyojak
+- Food Delivery Time Analysis
+
+## Certifications
+This portfolio includes 9 professional certificates.
+
+## Contact
+- Email: madhavibalsara07@gmail.com
+- LinkedIn: https://www.linkedin.com/in/madhavi-balsara
+
+## Live Portfolio
+https://madhavi151.github.io/Portfolio/
